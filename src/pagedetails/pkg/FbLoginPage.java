@@ -29,6 +29,7 @@ public class FbLoginPage {
 	}
 	
 	public void setvalues(String UN , String PSWD) throws InterruptedException {
+		System.out.println("Login");
 		username.sendKeys(UN);
 		password.sendKeys(PSWD);
 		Thread.sleep(1000);
